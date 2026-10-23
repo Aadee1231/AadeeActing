@@ -186,13 +186,13 @@ export default function ConceptA() {
       {/* featured project — one tap */}
       <footer className="relative z-10 border-t lab-hairline">
         <Link
-          to="/builds/roadster"
+          to="/builds/roadstronaut"
           className="flex items-center justify-between gap-4 px-6 py-5 transition-colors hover:bg-white/[0.03] md:px-10"
         >
           <span className="lab-eyebrow">latest build</span>
           <span className="lab-grotesk flex-1 text-sm md:text-base">
-            <span className="sm:hidden">Tesla Roadster — driving game</span>
-            <span className="hidden sm:inline">Tesla Roadster — interactive driving game</span>
+            <span className="sm:hidden">Roadstronaut — stunt arcade game</span>
+            <span className="hidden sm:inline">Roadstronaut — endless rocket-car stunt arcade</span>
           </span>
           <span className="lab-grotesk text-sm lab-verm">view →</span>
         </Link>

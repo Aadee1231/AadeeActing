@@ -1,13 +1,14 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import site from '@/content/site.json'
 
-const hubItems = [
-  { to: '/builds', label: 'Builds' },
+const navItems = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/work', label: 'Professional' },
   { to: '/acting', label: 'Acting' },
-  { to: '/work', label: 'Work' },
-  { to: '/create', label: 'Create' },
+  { to: '/builds', label: 'Builds' },
+  { to: '/create', label: 'Content' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ]
@@ -24,30 +25,46 @@ const actingAnchors = [
 ]
 
 const linkClass = ({ isActive }) =>
-  `text-sm ${isActive ? 'text-white' : 'text-neutral-300 hover:text-white'}`
+  `text-sm transition-colors ${
+    isActive ? 'text-white' : 'text-neutral-400 hover:text-white'
+  }`
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   const { pathname } = useLocation()
   const onActing = pathname === '/acting'
   const close = () => setOpen(false)
+  const toggleRef = useRef(null)
+
+  // close the mobile menu on route change or Escape
+  useEffect(() => { setOpen(false) }, [pathname])
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        toggleRef.current?.focus()
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [open])
 
   return (
-    <header className="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-neutral-950/60 border-b border-white/10">
-      <div className="container flex h-16 items-center justify-between">
-        {/* 🔗 Brand acts as 'Home' */}
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#08080d]/80 backdrop-blur-md supports-[backdrop-filter]:bg-[#08080d]/60">
+      <div className="hu-safe-x mx-auto flex h-16 max-w-[76rem] items-center justify-between">
         <Link
           to="/"
           onClick={close}
-          className="flex items-center gap-2 font-display text-xl tracking-tight hover:opacity-90"
-          aria-label="Go to home"
+          className="flex items-center gap-2.5 hover:opacity-90"
+          aria-label="Aadee Chheda — home"
         >
           <img src="/favicon.svg" alt="" className="h-6 w-6" />
-          <span>{site.name}</span>
+          <span className="hu-display text-[0.8rem] font-semibold tracking-[0.14em]">AADEE&nbsp;CHHEDA</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-6">
-          {hubItems.map(i => (
+        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary">
+          {navItems.slice(1).map((i) => (
             <NavLink key={i.to} to={i.to} className={linkClass}>
               {i.label}
             </NavLink>
@@ -55,17 +72,23 @@ export default function Navbar() {
           {onActing && <a href={site.resumeUrl} className="btn-primary ml-2" download>Résumé</a>}
         </nav>
 
-        <button className="md:hidden p-2 rounded-lg hover:bg-white/10" onClick={() => setOpen(v => !v)} aria-label="Toggle menu">
-          {open ? <X size={20}/> : <Menu size={20}/>}
+        <button
+          ref={toggleRef}
+          className="rounded-lg p-2 hover:bg-white/10 lg:hidden"
+          onClick={() => setOpen((v) => !v)}
+          aria-label={open ? 'Close menu' : 'Open menu'}
+          aria-expanded={open}
+        >
+          {open ? <X size={22} /> : <Menu size={22} />}
         </button>
       </div>
 
       {/* Acting sub-navigation (desktop) — preserves the original one-page anchors */}
       {onActing && (
-        <div className="hidden md:block border-t border-white/10">
-          <nav className="container flex items-center gap-5 overflow-x-auto py-2" aria-label="Acting sections">
-            {actingAnchors.map(i => (
-              <a key={i.href} href={i.href} className="text-xs text-neutral-300 hover:text-white whitespace-nowrap">
+        <div className="hidden border-t border-white/10 lg:block">
+          <nav className="mx-auto flex max-w-[76rem] items-center gap-5 overflow-x-auto px-10 py-2" aria-label="Acting sections">
+            {actingAnchors.map((i) => (
+              <a key={i.href} href={i.href} className="whitespace-nowrap text-xs text-neutral-400 hover:text-white">
                 {i.label}
               </a>
             ))}
@@ -74,26 +97,35 @@ export default function Navbar() {
       )}
 
       {open && (
-        <div className="md:hidden border-t border-white/10">
-          <div className="container py-3 space-y-2">
-            {hubItems.map(i => (
-              <NavLink key={i.to} to={i.to} onClick={close}
-                       className="block w-full text-left px-2 py-2 rounded-lg hover:bg-white/10 text-sm">
+        <div className="border-t border-white/10 lg:hidden">
+          <nav className="hu-safe-x hu-safe-b flex flex-col py-2" aria-label="Mobile">
+            {navItems.map((i) => (
+              <NavLink
+                key={i.to}
+                to={i.to}
+                end={i.end}
+                onClick={close}
+                className={({ isActive }) =>
+                  `block rounded-lg px-3 py-3 text-base ${
+                    isActive ? 'text-white' : 'text-neutral-300 hover:bg-white/5 hover:text-white'
+                  }`
+                }
+              >
                 {i.label}
               </NavLink>
             ))}
             {onActing && (
-              <div className="pt-2 mt-2 border-t border-white/10">
-                {actingAnchors.map(i => (
+              <div className="mt-2 border-t border-white/10 pt-2">
+                {actingAnchors.map((i) => (
                   <a key={i.href} href={i.href} onClick={close}
-                     className="block w-full text-left px-2 py-2 rounded-lg hover:bg-white/10 text-sm text-neutral-300">
+                     className="block rounded-lg px-3 py-2.5 text-sm text-neutral-400 hover:bg-white/5 hover:text-white">
                     {i.label}
                   </a>
                 ))}
-                <a href={site.resumeUrl} className="btn-primary w-full mt-2" download>Résumé</a>
+                <a href={site.resumeUrl} className="btn-primary mt-3 w-full" download>Résumé</a>
               </div>
             )}
-          </div>
+          </nav>
         </div>
       )}
     </header>

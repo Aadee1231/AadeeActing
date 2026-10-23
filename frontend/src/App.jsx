@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, Navigate } from 'react-router-dom'
 import SiteLayout from '@/layouts/SiteLayout'
 
 // Dev-only design lab — lazy chunk, outside SiteLayout, not in public nav.
@@ -50,6 +50,7 @@ export default function App() {
         />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="resume" element={<Navigate to="/work" replace />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

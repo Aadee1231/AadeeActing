@@ -118,10 +118,10 @@ export default function ConceptB() {
             </div>
 
             <footer className="flex items-end justify-between">
-              <Link to="/builds/roadster" className="group block">
+              <Link to="/builds/roadstronaut" className="group block">
                 <p className="lab-eyebrow">latest build</p>
                 <p className="lab-grotesk mt-1 text-sm md:text-base">
-                  Tesla Roadster — interactive driving game{' '}
+                  Roadstronaut — endless rocket-car stunt arcade{' '}
                   <span className="lab-verm transition-transform group-hover:translate-x-1 inline-block">→</span>
                 </p>
               </Link>
@@ -152,7 +152,7 @@ export default function ConceptB() {
               transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
               className="block text-[13vw] font-light md:text-8xl"
             >
-              TESLA
+              ROAD-
             </motion.span>
           </span>
           <span className="lab-mask">
@@ -163,18 +163,18 @@ export default function ConceptB() {
               transition={{ duration: 0.9, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
               className="lab-display block text-[13vw] font-light italic lab-verm md:text-8xl"
             >
-              ROADSTER
+              STRONAUT
             </motion.span>
           </span>
         </h2>
 
         <div className="mt-10 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
           <p className="max-w-md lab-dim leading-relaxed">
-            An interactive driving game built around the Tesla Roadster.
+            An endless rocket-car stunt arcade game — pilot the VX-1 through a neon night drive.
             The full case study — gameplay, tech, and decisions — is in progress.
           </p>
           <Link
-            to="/builds/roadster"
+            to="/builds/roadstronaut"
             className="lab-grotesk inline-flex items-center justify-center gap-2 border lab-hairline px-7 py-4 text-sm tracking-[0.15em] transition-colors hover:border-[#ff5147]/60 hover:text-[#ff5147]"
           >
             OPEN THE BUILD →

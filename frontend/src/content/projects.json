@@ -1,20 +1,69 @@
 [
   {
-    "slug": "roadster",
-    "title": "Tesla Roadster",
+    "slug": "roadstronaut",
+    "title": "ROADSTRONAUT",
     "kind": "Game",
-    "summary": "A driving game built around the Tesla Roadster.",
-    "status": "Showcase in progress",
-    "links": []
+    "tagline": "FLIP. FLY. SURVIVE.",
+    "summary": "An endless rocket-car stunt arcade game. Pilot the VX-1 through a neon night drive — leap hazards, rotate only while airborne, and land clean to keep the run alive.",
+    "detail": "Deterministic 120 Hz physics, seeded endless courses, original synthwave soundtrack, and a server-verified global leaderboard. Keyboard, pointer, and touch.",
+    "status": "Live",
+    "featured": true,
+    "selected": true,
+    "world": "build",
+    "image": "/media/roadstronaut-play.jpg",
+    "links": [
+      { "label": "Play now", "href": "https://roadstronaut.vercel.app" }
+    ]
   },
   {
     "slug": "staylock",
     "title": "StayLock",
     "kind": "iOS App",
-    "summary": "A focus app developed by Aadee Inc.",
+    "summary": "A focus app developed by Aadee Inc — lock your phone behind AR bars until the session ends.",
     "status": "Showcase in progress",
+    "selected": true,
+    "world": "build",
     "links": [
       { "label": "Privacy Policy", "href": "/staylock/privacy" }
     ]
+  },
+  {
+    "slug": "arcfore",
+    "title": "Arcfore",
+    "kind": "iOS App",
+    "summary": "A premium AI golf companion — real course discovery, scorekeeping, swing-frame analysis, and a coach grounded in your own data.",
+    "status": "Showcase in progress",
+    "selected": true,
+    "world": "build",
+    "links": []
+  },
+  {
+    "slug": "aqua-static",
+    "title": "Aqua Static",
+    "kind": "Web App",
+    "summary": "A live 3D map of UNC-Chapel Hill — AI-structured posts, nearby matching, and an AI radio station narrating campus in real time. Built at HackNC.",
+    "status": "Showcase in progress",
+    "selected": true,
+    "world": "build",
+    "links": []
+  },
+  {
+    "slug": "actcoach",
+    "title": "AI Acting Coach",
+    "kind": "Web App",
+    "summary": "An AI-powered acting coach — where the stage and the software meet.",
+    "status": "Showcase in progress",
+    "selected": true,
+    "world": "build",
+    "links": []
+  },
+  {
+    "slug": "pathway",
+    "title": "Pathway",
+    "kind": "Web App",
+    "summary": "Tells college students early whether a course is slipping — and what to do about it this week.",
+    "status": "Showcase in progress",
+    "world": "build",
+    "links": []
   }
 ]
