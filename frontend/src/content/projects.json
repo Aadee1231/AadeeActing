@@ -10,9 +10,13 @@
     "featured": true,
     "selected": true,
     "world": "build",
+    "categories": ["games", "websites"],
     "image": "/media/roadstronaut-play.jpg",
+    "images": ["/media/roadstronaut-play.jpg", "/media/roadstronaut-menu.jpg"],
+    "stack": ["TypeScript", "Phaser 3", "Vite", "Supabase + RLS", "Vercel serverless", "Playwright"],
     "links": [
-      { "label": "Play now", "href": "https://roadstronaut.vercel.app" }
+      { "label": "Play now", "href": "https://roadstronaut.vercel.app" },
+      { "label": "GitHub", "href": "https://github.com/Aadee1231/Roadstronaut" }
     ],
     "caseStudy": {
       "problem": "Can a browser game feel as tight as a native arcade title — with physics fair enough to power a real global leaderboard?",
@@ -34,6 +38,8 @@
     "status": "Showcase in progress",
     "selected": true,
     "world": "build",
+    "categories": ["mobile", "experiments"],
+    "stack": ["Expo SDK 54", "React Native", "ViroReact (AR)", "Clerk", "TypeScript"],
     "links": [
       { "label": "Privacy Policy", "href": "/staylock/privacy" }
     ],
@@ -57,6 +63,8 @@
     "status": "Showcase in progress",
     "selected": true,
     "world": "build",
+    "categories": ["mobile", "ai"],
+    "stack": ["Expo", "React Native", "OpenAI API", "TypeScript"],
     "links": []
   },
   {
@@ -67,6 +75,8 @@
     "status": "Showcase in progress",
     "selected": true,
     "world": "build",
+    "categories": ["websites", "ai"],
+    "stack": ["Next.js", "TypeScript", "PostgreSQL + Drizzle", "LLM structuring", "3D map rendering"],
     "links": [],
     "caseStudy": {
       "problem": "A campus full of people who have exactly what someone else needs — a charger, notes, a spare hour — with no live map of any of it.",
@@ -87,6 +97,8 @@
     "status": "Showcase in progress",
     "selected": true,
     "world": "build",
+    "categories": ["websites", "ai"],
+    "stack": ["Next.js", "TypeScript", "LLM integration"],
     "links": []
   },
   {
@@ -96,6 +108,8 @@
     "summary": "Tells college students early whether a course is slipping — and what to do about it this week.",
     "status": "Showcase in progress",
     "world": "build",
+    "categories": ["websites", "ai"],
+    "stack": ["Next.js", "TypeScript", "PostgreSQL + Drizzle", "ML modeling"],
     "links": [],
     "caseStudy": {
       "problem": "College students usually learn a course is slipping after it's too late to change the outcome.",
@@ -107,5 +121,74 @@
       ],
       "hardest": "Proprietary product — the interesting engineering lives where prediction meets a check-in cadence students will actually keep."
     }
+  },
+  {
+    "slug": "sightline",
+    "title": "SightLine",
+    "kind": "Hardware + AI",
+    "summary": "An AI OS for the physical world — an iPhone sensor gateway relays live POV to a laptop Mission Control running vision, geo memory, and assistive intelligence. VTHacks 14.",
+    "status": "Hackathon build",
+    "world": "build",
+    "categories": ["experiments", "ai", "websites"],
+    "stack": ["iOS", "WebSocket relay", "Computer vision", "Bonjour", "GitHub Pages"],
+    "links": [
+      { "label": "sightline.surf", "href": "https://sightline.surf" }
+    ],
+    "caseStudy": {
+      "problem": "Phones can see the world — but the intelligence about what's around you lives scattered across apps. What if the device relayed perception itself?",
+      "built": "A two-node system: SIGHTLINE Link, an iPhone app that streams the camera/sensor feed over WebSocket, and a laptop Mission Control that ingests the relay, runs vision and geo memory, and renders an assistive interface.",
+      "stack": ["iOS", "WebSocket relay", "Computer vision", "Bonjour discovery", "Deep links", "GitHub Pages"],
+      "decisions": [
+        "Local-first over cloud — the phone finds Mission Control on the same network via Bonjour, with QR-assisted and manual-IP fallback paths.",
+        "Deep links carry link state between apps so pairing takes seconds, not setup screens."
+      ],
+      "hardest": "Real-time plumbing across devices — keeping the relay protocol simple enough to stay debuggable inside a hackathon."
+    }
+  },
+  {
+    "slug": "flavur",
+    "title": "Flavur AI",
+    "kind": "Mobile App · Startup",
+    "summary": "A generative-AI cooking assistant — LLM-driven cooking help in a React Native app, built and launched with Flavur AI Inc.",
+    "status": "Launched",
+    "world": "build",
+    "categories": ["mobile", "ai"],
+    "stack": ["React Native", "Expo", "OpenAI API", "Supabase", "Modal"],
+    "links": [
+      { "label": "flavur.ai", "href": "https://flavur.ai" }
+    ]
+  },
+  {
+    "slug": "goldenxi",
+    "title": "GoldenXI",
+    "kind": "Web App",
+    "summary": "A World Cup prediction app — brackets, private groups, leaderboard, and interactive AI games.",
+    "status": "Showcase in progress",
+    "world": "build",
+    "categories": ["games", "websites"],
+    "stack": ["Next.js", "TypeScript"],
+    "links": []
+  },
+  {
+    "slug": "lockin",
+    "title": "LockIn",
+    "kind": "Mobile App",
+    "summary": "A discipline tracker — gamified habits checked off by tapping real NFC tags on the places that matter.",
+    "status": "In development",
+    "world": "build",
+    "categories": ["mobile", "experiments"],
+    "stack": ["Expo", "React Native", "react-native-nfc-manager", "TypeScript"],
+    "links": []
+  },
+  {
+    "slug": "tapspend",
+    "title": "TapSpend",
+    "kind": "Mobile App",
+    "summary": "An iPhone-first expense tracker built around one idea: logging an expense should take seconds, not minutes.",
+    "status": "In development",
+    "world": "build",
+    "categories": ["mobile"],
+    "stack": ["Expo", "React Native", "TypeScript"],
+    "links": []
   }
 ]
