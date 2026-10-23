@@ -1,27 +1,29 @@
-import Hero from '@/components/Hero'
-import Credits from '@/components/Credits'
-import VideoPlayer from '@/components/VideoPlayer'
+import { Link } from 'react-router-dom'
+import site from '@/content/site.json'
 
-export default function Home(){
+const sections = [
+  { to: '/builds', label: 'Builds', desc: 'Software, games, apps & experiments' },
+  { to: '/acting', label: 'Acting', desc: 'Headshots, reel, credits & training' },
+  { to: '/work', label: 'Work', desc: 'Professional experience' },
+  { to: '/create', label: 'Create', desc: 'Content & personal projects' },
+  { to: '/about', label: 'About', desc: 'The whole story' },
+  { to: '/contact', label: 'Contact', desc: 'Get in touch' },
+]
+
+export default function Home() {
   return (
-    <>
-      <Hero />
+    <section className="section">
+      <h1 className="title-home">{site.name}</h1>
+      <p className="subtitle mt-3">Engineer • Actor • Creator</p>
 
-      <section className="section">
-        <h2 className="title">Selected Credits</h2>
-        <p className="subtitle mt-2">Recent film, web, and stage appearances.</p>
-        <div className="mt-6">
-          <Credits />
-        </div>
-      </section>
-
-      <section className="section">
-        <h2 className="title">Reel</h2>
-        <p className="subtitle mt-2">Clips highlighting range and presence on camera.</p>
-        <div className="mt-6">
-          <VideoPlayer />
-        </div>
-      </section>
-    </>
+      <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {sections.map((s) => (
+          <Link key={s.to} to={s.to} className="card p-5 text-left">
+            <h2 className="font-medium text-lg">{s.label}</h2>
+            <p className="text-neutral-400 text-sm mt-1">{s.desc}</p>
+          </Link>
+        ))}
+      </div>
+    </section>
   )
 }

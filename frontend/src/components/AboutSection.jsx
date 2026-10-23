@@ -4,7 +4,7 @@ import site from '@/content/site.json'
 export default function AboutSection(){
   const portrait =
     site.heroHeadshots?.[3]?.src ||
-    site.gallery?.[Random]?.src ||
+    site.gallery?.[0]?.src ||
     '/headshots/primary.jpg'
 
   return (

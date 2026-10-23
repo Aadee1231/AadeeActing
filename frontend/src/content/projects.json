@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "roadster",
+    "title": "Tesla Roadster",
+    "kind": "Game",
+    "summary": "A driving game built around the Tesla Roadster.",
+    "status": "Showcase in progress",
+    "links": []
+  },
+  {
+    "slug": "staylock",
+    "title": "StayLock",
+    "kind": "iOS App",
+    "summary": "A focus app developed by Aadee Inc.",
+    "status": "Showcase in progress",
+    "links": [
+      { "label": "Privacy Policy", "href": "/staylock/privacy" }
+    ]
+  }
+]

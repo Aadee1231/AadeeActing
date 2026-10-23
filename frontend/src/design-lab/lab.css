@@ -1,0 +1,42 @@
+/* Design Lab scoped styles — only loaded with the /design-lab chunk */
+
+.lab-root {
+  background: #0a0b0f;
+  color: #f4f1ea;
+  min-height: 100dvh;
+  font-family: 'Space Grotesk', Inter, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+.lab-display { font-family: 'Fraunces', Georgia, serif; }
+.lab-grotesk { font-family: 'Space Grotesk', Inter, system-ui, sans-serif; }
+
+.lab-eyebrow {
+  font-family: 'Space Grotesk', ui-monospace, monospace;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  color: rgba(244, 241, 234, 0.55);
+}
+
+.lab-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(244, 241, 234, 0.8);
+}
+@supports not (-webkit-text-stroke: 1px #fff) {
+  .lab-outline { color: rgba(244, 241, 234, 0.14); }
+}
+
+.lab-mask { display: block; overflow: hidden; }
+
+/* pointer capability helpers — touch gets its own interaction pattern */
+@media (pointer: fine) { .lab-coarse-only { display: none !important; } }
+@media (pointer: coarse) { .lab-fine-only { display: none !important; } }
+
+.lab-hairline { border-color: rgba(244, 241, 234, 0.12); }
+.lab-verm { color: #ff5147; }
+.lab-dim { color: rgba(244, 241, 234, 0.55); }
+
+/* monogram stack needs real 3d space */
+.lab-mono-stage { perspective: 900px; }
+.lab-mono-stack { transform-style: preserve-3d; }

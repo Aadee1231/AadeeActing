@@ -1,76 +1,57 @@
-import Navbar from '@/components/Navbar'
-import Footer from '@/components/Footer'
-import Hero from '@/components/Hero'
-import AboutSection from '@/components/AboutSection'
-import Credits from '@/components/Credits'
-import VideoPlayer from '@/components/VideoPlayer'
-import HeadshotGrid from '@/components/HeadshotGrid'
-import ContactForm from '@/components/ContactForm'
-import Reveal from '@/components/Reveal'
-import site from '@/content/site.json'
-import { Toaster } from 'react-hot-toast'
+import { lazy, Suspense } from 'react'
+import { Routes, Route } from 'react-router-dom'
+import SiteLayout from '@/layouts/SiteLayout'
 
-export default function App(){
+// Dev-only design lab — lazy chunk, outside SiteLayout, not in public nav.
+// Remove this import + route (and src/design-lab/) before production launch.
+const DesignLab = lazy(() => import('@/design-lab/DesignLab'))
+import Home from '@/pages/Home'
+import Acting from '@/pages/Acting'
+import Builds from '@/pages/Builds'
+import BuildDetail from '@/pages/BuildDetail'
+import About from '@/pages/About'
+import Contact from '@/pages/Contact'
+import Placeholder from '@/pages/Placeholder'
+import NotFound from '@/pages/NotFound'
+
+export default function App() {
   return (
-    <div className="min-h-dvh bg-theme">
-      <Navbar />
-      <Toaster position="top-center" />
-
-      {/* HERO */}
-      <Hero />
-
-      {/* ABOUT */}
-      <AboutSection />
-
-      {/* CREDITS (on charcoal) */}
-      <section id="credits" className="section">
-        <Reveal><h2 className="title">Selected Credits</h2></Reveal>
-        <Reveal delay={.05}><p className="subtitle mt-2">Recent film, web, and stage appearances.</p></Reveal>
-        <Reveal delay={.1} className="mt-6"><Credits /></Reveal>
-      </section>
-
-      {/* REEL (deep red tint) */}
-      <section id="reel" className="section section-red">
-        <Reveal><h2 className="title">Reel</h2></Reveal>
-        <Reveal delay={.05}><p className="subtitle mt-2">Clips highlighting range and presence on camera.</p></Reveal>
-        <Reveal delay={.1} className="mt-6"><VideoPlayer /></Reveal>
-      </section>
-
-      {/* TRAINING (alt background) */}
-      <section id="training" className="section section-warm section-red">
-        <Reveal><h2 className="title">Training</h2></Reveal>
-        <Reveal delay={.1}>
-          <ul className="mt-6 grid md:grid-cols-2 gap-3">
-            {site.training?.map((t,i)=>(
-              <li key={i} className="card p-4">
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="font-medium">{t.area}</p>
-                    <p className="text-neutral-400 text-sm">{t.teacher} • {t.place}</p>
-                  </div>
-                  {t.years && <span className="badge">{t.years}</span>}
-                </div>
-              </li>
-            ))}
-          </ul>
-        </Reveal>
-      </section>
-
-      {/* PHOTOS (dark) */}
-      <section id="photos" className="section">
-        <Reveal><h2 className="title">Photos</h2></Reveal>
-        <Reveal delay={.05}><p className="subtitle mt-2">Headshots & on-set stills.</p></Reveal>
-        <Reveal delay={.1} className="mt-6"><HeadshotGrid /></Reveal>
-      </section>
-
-      {/* CONTACT (alt) */}
-      <section id="contact" className="section section-warm section-red">
-        <Reveal><h2 className="title">Contact</h2></Reveal>
-        <Reveal delay={.05}><p className="subtitle mt-2">For bookings and auditions. Based in {site.location}.</p></Reveal>
-        <Reveal delay={.1} className="mt-6"><ContactForm /></Reveal>
-      </section>
-
-      <Footer />
-    </div>
+    <Routes>
+      <Route
+        path="design-lab"
+        element={
+          <Suspense fallback={<div className="min-h-dvh bg-[#0a0b0f]" />}>
+            <DesignLab />
+          </Suspense>
+        }
+      />
+      <Route element={<SiteLayout />}>
+        <Route index element={<Home />} />
+        <Route path="acting" element={<Acting />} />
+        <Route path="builds" element={<Builds />} />
+        <Route path="builds/:slug" element={<BuildDetail />} />
+        <Route
+          path="work"
+          element={
+            <Placeholder
+              title="Work"
+              blurb="Professional experience and career work. This section is in progress."
+            />
+          }
+        />
+        <Route
+          path="create"
+          element={
+            <Placeholder
+              title="Create"
+              blurb="Content, experiments, and things made for fun. This section is in progress."
+            />
+          }
+        />
+        <Route path="about" element={<About />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
   )
 }
