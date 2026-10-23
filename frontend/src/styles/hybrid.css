@@ -211,6 +211,24 @@
 }
 .hu-btn-gold:hover { transform: translateY(-2px); filter: brightness(1.08); }
 
+/* CREATE world — studio magenta */
+.hu-btn-create {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: var(--hu-create);
+  color: #1a071d;
+  padding: 0.9rem 1.5rem;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.hu-btn-create:hover { transform: translateY(-2px); filter: brightness(1.08); }
+
 /* ---- section rhythm ---- */
 .hu-section { position: relative; padding-block: clamp(4.5rem, 12vw, 9rem); }
 .hu-wrap { margin-inline: auto; max-width: 76rem; padding-inline: 1.25rem; }

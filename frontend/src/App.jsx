@@ -11,6 +11,7 @@ import Builds from '@/pages/Builds'
 import BuildDetail from '@/pages/BuildDetail'
 import Work from '@/pages/Work'
 import About from '@/pages/About'
+import Create from '@/pages/Create'
 import Contact from '@/pages/Contact'
 import Placeholder from '@/pages/Placeholder'
 import ResumeRedirect from '@/pages/ResumeRedirect'
@@ -33,15 +34,7 @@ export default function App() {
         <Route path="builds" element={<Builds />} />
         <Route path="builds/:slug" element={<BuildDetail />} />
         <Route path="work" element={<Work />} />
-        <Route
-          path="create"
-          element={
-            <Placeholder
-              title="Create"
-              blurb="Content, experiments, and things made for fun. This section is in progress."
-            />
-          }
-        />
+        <Route path="create" element={<Create />} />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
         <Route path="resume" element={<ResumeRedirect />} />
