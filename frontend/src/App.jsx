@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
 import SiteLayout from '@/layouts/SiteLayout'
 
 // Dev-only design lab — lazy chunk, outside SiteLayout, not in public nav.
@@ -9,9 +9,11 @@ import Home from '@/pages/Home'
 import Acting from '@/pages/Acting'
 import Builds from '@/pages/Builds'
 import BuildDetail from '@/pages/BuildDetail'
+import Work from '@/pages/Work'
 import About from '@/pages/About'
 import Contact from '@/pages/Contact'
 import Placeholder from '@/pages/Placeholder'
+import ResumeRedirect from '@/pages/ResumeRedirect'
 import NotFound from '@/pages/NotFound'
 
 export default function App() {
@@ -30,15 +32,7 @@ export default function App() {
         <Route path="acting" element={<Acting />} />
         <Route path="builds" element={<Builds />} />
         <Route path="builds/:slug" element={<BuildDetail />} />
-        <Route
-          path="work"
-          element={
-            <Placeholder
-              title="Work"
-              blurb="Professional experience and career work. This section is in progress."
-            />
-          }
-        />
+        <Route path="work" element={<Work />} />
         <Route
           path="create"
           element={
@@ -50,7 +44,7 @@ export default function App() {
         />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
-        <Route path="resume" element={<Navigate to="/work" replace />} />
+        <Route path="resume" element={<ResumeRedirect />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

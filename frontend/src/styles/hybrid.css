@@ -131,6 +131,68 @@
   pointer-events: none;
 }
 
+/* ---- WORK world: obsidian blueprint ---- */
+.hu-blueprint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(159, 182, 218, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(159, 182, 218, 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(80rem 60rem at 50% 0%, black 30%, transparent 80%);
+  -webkit-mask-image: radial-gradient(80rem 60rem at 50% 0%, black 30%, transparent 80%);
+}
+
+.hu-chip {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(159, 182, 218, 0.3);
+  background: rgba(159, 182, 218, 0.07);
+  color: #c3d2e8;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.hu-btn-steel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: var(--hu-work);
+  color: #0a0d14;
+  padding: 0.9rem 1.5rem;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.hu-btn-steel:hover { transform: translateY(-2px); filter: brightness(1.08); }
+
+.hu-btn-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--hu-paper);
+  border: 1px solid rgba(159, 182, 218, 0.4);
+  padding: 0.9rem 1.5rem;
+  transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.hu-btn-line:hover { border-color: var(--hu-work); color: var(--hu-work); transform: translateY(-2px); }
+
+.hu-num { font-variant-numeric: tabular-nums; }
+
 /* ---- section rhythm ---- */
 .hu-section { position: relative; padding-block: clamp(4.5rem, 12vw, 9rem); }
 .hu-wrap { margin-inline: auto; max-width: 76rem; padding-inline: 1.25rem; }

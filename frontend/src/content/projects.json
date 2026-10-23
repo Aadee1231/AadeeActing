@@ -13,7 +13,18 @@
     "image": "/media/roadstronaut-play.jpg",
     "links": [
       { "label": "Play now", "href": "https://roadstronaut.vercel.app" }
-    ]
+    ],
+    "caseStudy": {
+      "problem": "Can a browser game feel as tight as a native arcade title — with physics fair enough to power a real global leaderboard?",
+      "built": "An endless rocket-car stunt arcade game: one-button jump, mid-air flips, and landings that demand timing. Portrait and landscape, keyboard, touch, and pointer.",
+      "stack": ["TypeScript", "Phaser 3", "Vite", "Supabase + RLS", "Vercel serverless", "Playwright", "Web Audio"],
+      "decisions": [
+        "Deterministic 120 Hz fixed-timestep simulation — every run is exactly replayable.",
+        "Input logs are encoded and verified server-side, which is what makes the leaderboard honest.",
+        "Original canvas-drawn art and generated synth soundtrack — zero external assets."
+      ],
+      "hardest": "Landing fairness. The takeoff press never rotates the car, a held press can't flip until it's released, and unsafe landings end the run — so the seeded course generator has to tune jump reach against recovery time, not just difficulty."
+    }
   },
   {
     "slug": "staylock",
@@ -25,7 +36,18 @@
     "world": "build",
     "links": [
       { "label": "Privacy Policy", "href": "/staylock/privacy" }
-    ]
+    ],
+    "caseStudy": {
+      "problem": "Focus apps are easy to dismiss. What if the phone itself became the obstacle?",
+      "built": "An iOS focus app that locks your phone behind augmented-reality jail bars until the session ends — the lockdown is spatial, rendered on your actual desk.",
+      "stack": ["Expo SDK 54", "React Native", "ViroReact (AR)", "Clerk auth", "TypeScript", "Xcode native toolchain"],
+      "decisions": [
+        "AR makes the constraint physical — a jail on your desk, not a screen overlay you can swipe away.",
+        "Adopted the iOS UIScene lifecycle early via Expo plugins for iOS/iPadOS 26+ compatibility.",
+        "Family Controls API was fully built on a v2 branch, then deliberately deferred pending Apple's entitlement — shipped v1 without it rather than block the release."
+      ],
+      "hardest": "Native-toolchain depth — Viro's prebuilt iOS minimum forced deployment-target coordination across Expo config plugins, CocoaPods properties, and Xcode build phases."
+    }
   },
   {
     "slug": "arcfore",
@@ -45,7 +67,17 @@
     "status": "Showcase in progress",
     "selected": true,
     "world": "build",
-    "links": []
+    "links": [],
+    "caseStudy": {
+      "problem": "A campus full of people who have exactly what someone else needs — a charger, notes, a spare hour — with no live map of any of it.",
+      "built": "A real-time 3D map of UNC–Chapel Hill. Students post needs or offers in plain English, an AI structures each post onto the map, a matching engine connects people nearby, and an AI radio station narrates what's happening — alongside real Chapel Hill Transit routes.",
+      "stack": ["Next.js", "TypeScript", "PostgreSQL + Drizzle", "LLM structuring", "3D map rendering", "Transit data"],
+      "decisions": [
+        "Natural language in, structured map data out — the model parses intent instead of generating content.",
+        "A live map plus a narrated radio layer makes ambient campus activity legible at a glance."
+      ],
+      "hardest": "Built end-to-end at HackNC — design, realtime data, AI structuring, and a demoable 3D map inside a hackathon window."
+    }
   },
   {
     "slug": "actcoach",
@@ -64,6 +96,16 @@
     "summary": "Tells college students early whether a course is slipping — and what to do about it this week.",
     "status": "Showcase in progress",
     "world": "build",
-    "links": []
+    "links": [],
+    "caseStudy": {
+      "problem": "College students usually learn a course is slipping after it's too late to change the outcome.",
+      "built": "A web app that predicts early whether a class is at risk — and tells the student what to do about it this week, not just a score.",
+      "stack": ["Next.js", "TypeScript", "PostgreSQL + Drizzle", "ML modeling", "Python experiment notebooks"],
+      "decisions": [
+        "Early-warning beats perfect prediction — the product optimizes for the next action, not the metric.",
+        "Model quality is validated offline with cross-validated early- and mid-term experiments before anything touches product copy."
+      ],
+      "hardest": "Proprietary product — the interesting engineering lives where prediction meets a check-in cadence students will actually keep."
+    }
   }
 ]

@@ -1,0 +1,175 @@
+{
+  "tagline": "Software engineer & interdisciplinary builder",
+  "headline": "Engineering ideas into reality.",
+  "intro": "CS + Business student at NC State, Park Scholar, and builder of shipped products — from internal AI tools at Lenovo to apps with 100K+ downloads. I like the whole problem: architecture, interface, and the people it serves.",
+
+  "links": {
+    "email": "adimchheda@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/aadee-chheda/",
+    "github": "https://github.com/Aadee1231",
+    "flavur": "https://flavur.ai"
+  },
+
+  "resume": {
+    "viewUrl": "/Aadee_Chheda_Resume.pdf",
+    "downloadName": "Aadee_Chheda_Resume.pdf",
+    "status": "available",
+    "updated": "October 2026",
+    "note": "One page, PDF. The same document recruiters receive."
+  },
+
+  "education": {
+    "school": "North Carolina State University",
+    "place": "Raleigh, NC",
+    "degree": "B.S. Computer Science · Business Administration",
+    "graduation": "Expected May 2028",
+    "honors": ["Park Scholar", "Honors University Program"]
+  },
+
+  "achievements": [
+    { "title": "Park Scholar", "detail": "NC State's merit-based full scholarship for leadership, scholarship, service, and character." },
+    { "title": "100K+ app downloads", "detail": "Cumulative installs across products shipped through Aadee Inc. while in high school." },
+    { "title": "Lead IT Technician", "detail": "Promoted to lead on NC State's central IT desk (OIT WIC)." },
+    { "title": "Hackathon builds", "detail": "Working products designed and shipped at HackNC, HackDuke, HackUNCP, and VTHacks." }
+  ],
+
+  "experience": [
+    {
+      "company": "Lenovo",
+      "place": "Raleigh, NC",
+      "role": "Global Social Media Analytics & AI Integration Intern",
+      "dates": "May 2026 — Present",
+      "current": true,
+      "tags": ["AI tooling", "Analytics dashboards", "Workflow automation", "DOMO", "Monday.com", "Governance"],
+      "bullets": [
+        {
+          "title": "AI product & automation development",
+          "text": "Build and prototype internal AI tools for Lenovo's global social teams, translating manual marketing workflows into usable applications for content intelligence, compliance, reporting, and campaign operations."
+        },
+        {
+          "title": "FIFA World Cup social intelligence",
+          "text": "Developing the FIFA Social Content Generator & Intelligence System — AI-assisted ideation, content verification, performance insights, and social dashboards supporting Lenovo's World Cup marketing."
+        },
+        {
+          "title": "Paid media budget pacing",
+          "text": "Engineered a budget pacing dashboard consolidating campaign budget and spend data, flagging over/under-pacing and supporting live-refresh workflows."
+        },
+        {
+          "title": "Compliance & governance automation",
+          "text": "Created an AI-powered social compliance workflow evaluating account data and critical issues, streamlining review across brand, licensing, tone-of-voice, and governance requirements."
+        }
+      ]
+    },
+    {
+      "company": "Flavur AI Inc.",
+      "place": "Raleigh, NC",
+      "role": "AI Engineering & Product Management",
+      "dates": "June 2025 — Present",
+      "current": true,
+      "tags": ["React Native", "Expo", "OpenAI API", "Supabase", "Modal", "LLMs"],
+      "bullets": [
+        {
+          "title": "AI application development",
+          "text": "Led end-to-end development and deployment of a generative-AI cooking assistant, integrating LLMs with a React Native frontend for real-time, AI-driven user experiences."
+        },
+        {
+          "title": "End-to-end product engineering",
+          "text": "Full-stack development and launch of a consumer-facing mobile app with React Native + Expo — architecture through deployment, bridging iOS and Android."
+        },
+        {
+          "title": "Mobile UI & AI experience",
+          "text": "Translated complex backend capabilities into intuitive, visually driven interfaces using the OpenAI API, Supabase, and Modal."
+        },
+        {
+          "title": "Infrastructure & data flow",
+          "text": "Built data-flow pipelines and reactive state management for high-performance frontend responsiveness; accelerated the dev lifecycle with AI coding agents."
+        }
+      ]
+    },
+    {
+      "company": "NC State Office of Information Technology (WIC)",
+      "place": "Raleigh, NC",
+      "role": "Lead IT Technician",
+      "dates": "August 2025 — Present",
+      "current": true,
+      "tags": ["Hardware", "Software", "Networking", "macOS · iOS · Android · Windows"],
+      "bullets": [
+        {
+          "title": "Technical problem solving",
+          "text": "Diagnose and resolve complex hardware, software, malware, and network issues across a wide range of devices, delivering technical and customer support to the university community."
+        }
+      ]
+    },
+    {
+      "company": "Aadee Inc.",
+      "place": "Charlotte, NC",
+      "role": "Founder",
+      "dates": "June 2021 — June 2024",
+      "current": false,
+      "tags": ["React", "Python", "AWS", "Vercel", "Modal", "Multi-agent AI", "E-commerce"],
+      "bullets": [
+        {
+          "title": "AI/ML products",
+          "text": "Designed and deployed AI-powered chatbots and multi-agent business tools automating social media, scheduling, customer service, issue detection, and data analytics for enterprise clients."
+        },
+        {
+          "title": "Mobile app development",
+          "text": "Directed full-lifecycle development of iOS, Android, and web applications with React, Python, and cloud platforms — over 100,000 cumulative downloads."
+        },
+        {
+          "title": "Cross-functional collaboration",
+          "text": "Partnered with clients' support teams to deliver proofs of concept and product features from inception through design feedback, implementation, and launch."
+        },
+        {
+          "title": "Customer & market insight",
+          "text": "Managed end-to-end technical solutions for small businesses — e-commerce platforms and CRM integrations to drive engagement and revenue."
+        }
+      ]
+    },
+    {
+      "company": "KM Accounting & Tax Services",
+      "place": "NC",
+      "role": "Certified QuickBooks Accountant",
+      "dates": "January 2018 — May 2024",
+      "current": false,
+      "tags": ["QuickBooks", "TaxAct", "Drake", "Microsoft Office"],
+      "bullets": [
+        {
+          "title": "Financial software & clients",
+          "text": "Managed financial records, reconciliations, and tax documentation for multiple clients; spearheaded the move to cloud-based accounting workflows and drove new client onboarding."
+        }
+      ]
+    }
+  ],
+
+  "skills": [
+    {
+      "category": "Programming languages",
+      "items": ["Java", "Python", "JavaScript", "TypeScript", "C#", "SQL", "HTML/CSS"]
+    },
+    {
+      "category": "Frontend & mobile",
+      "items": ["React", "React Native", "Expo", "iOS SDK", "Android SDK", "Responsive UI/UX", "Phaser 3"]
+    },
+    {
+      "category": "Backend & APIs",
+      "items": ["Node.js", "REST APIs", "Serverless functions", "Supabase", "Clerk"]
+    },
+    {
+      "category": "Databases & infrastructure",
+      "items": ["PostgreSQL", "AWS", "Google Cloud", "Azure", "Vercel", "Modal", "CI/CD"]
+    },
+    {
+      "category": "AI & machine learning",
+      "items": ["LLM integration", "OpenAI API", "PyTorch", "TensorFlow", "CNN models", "Prompt engineering", "AI coding agents"]
+    },
+    {
+      "category": "Tools & practices",
+      "items": ["Git", "VS Code", "Android Studio", "Playwright", "Unity", "Linux", "Bash", "Power BI", "DOMO", "Monday.com"]
+    }
+  ],
+
+  "foundations": "Data structures, algorithms, system design, and software engineering fundamentals through the NC State CS curriculum — applied daily across shipped work.",
+
+  "featuredProjects": ["roadstronaut", "staylock", "aqua-static", "pathway"]
+}
