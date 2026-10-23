@@ -85,10 +85,11 @@ export default function Navbar() {
 
       {/* Acting sub-navigation (desktop) — preserves the original one-page anchors */}
       {onActing && (
-        <div className="hidden border-t border-white/10 lg:block">
-          <nav className="mx-auto flex max-w-[76rem] items-center gap-5 overflow-x-auto px-10 py-2" aria-label="Acting sections">
+        <div className="hidden border-t border-white/[0.07] lg:block">
+          <nav className="mx-auto flex max-w-[76rem] items-center gap-6 overflow-x-auto px-10 py-1.5" aria-label="Acting sections">
             {actingAnchors.map((i) => (
-              <a key={i.href} href={i.href} className="whitespace-nowrap text-xs text-neutral-400 hover:text-white">
+              <a key={i.href} href={i.href}
+                 className="whitespace-nowrap text-[0.65rem] uppercase tracking-[0.22em] text-neutral-500 transition-colors hover:text-[var(--hu-perform,#e8b45f)]">
                 {i.label}
               </a>
             ))}
