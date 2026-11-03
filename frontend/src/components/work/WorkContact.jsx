@@ -37,7 +37,7 @@ export default function WorkContact() {
         </p>
 
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-          <Link to="/contact" className="hu-btn-steel">
+          <Link to="/contact?type=engineering" className="hu-btn-steel">
             Get in touch
           </Link>
           <a href={`mailto:${l.email}`} className="hu-btn-line">

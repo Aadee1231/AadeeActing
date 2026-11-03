@@ -59,7 +59,7 @@ export default function ActingContact() {
         </nav>
 
         <div className="mt-12">
-          <ContactForm />
+          <ContactForm defaultCategory="acting" />
         </div>
       </motion.div>
     </section>

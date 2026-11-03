@@ -1,14 +1,16 @@
-import ContactForm from '@/components/ContactForm'
-import site from '@/content/site.json'
+import { useEffect } from 'react'
+import ContactHero from '@/components/contact/ContactHero'
+import ContactSection from '@/components/contact/ContactSection'
 
 export default function Contact() {
+  useEffect(() => {
+    document.title = 'Contact — Aadee Chheda'
+  }, [])
+
   return (
-    <section className="section">
-      <h1 className="title">Contact</h1>
-      <p className="subtitle mt-2">Get in touch. Based in {site.location}.</p>
-      <div className="mt-6">
-        <ContactForm />
-      </div>
-    </section>
+    <div className="hu">
+      <ContactHero />
+      <ContactSection />
+    </div>
   )
 }

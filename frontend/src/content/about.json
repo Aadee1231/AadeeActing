@@ -1,0 +1,160 @@
+{
+  "hero": {
+    "kicker": "the person behind the universe",
+    "line1": "I never really",
+    "line2": "picked one thing.",
+    "intro": "I'm Aadee — I write software, I perform, and I film the whole thing. This site is split into four worlds because that's genuinely how my life is organized. This page is the hallway between them.",
+    "facts": [
+      { "k": "from", "v": "Charlotte, NC" },
+      { "k": "now", "v": "Raleigh, NC" },
+      { "k": "studying", "v": "CS + Business, NC State" },
+      { "k": "honors", "v": "Park Scholar" }
+    ],
+    "frames": [
+      { "src": "/media/portrait.jpg", "alt": "Aadee on stage as Passepartout, arms open to the audience", "caption": "center stage" },
+      { "src": "/media/hero-face.jpg", "alt": "Aadee mid-performance in a Bollywood dance piece", "caption": "seven years of dance" },
+      { "src": "/media/roadstronaut-play.jpg", "alt": "ROADSTRONAUT gameplay — neon rocket car on a night course", "caption": "the latest build" }
+    ]
+  },
+
+  "story": {
+    "heading": "the short version",
+    "sub": "Four chapters, all true, none of them finished.",
+    "chapters": [
+      {
+        "num": "01",
+        "slug": "beginning",
+        "title": "THE BEGINNING",
+        "kicker": "charlotte, nc",
+        "body": [
+          "I grew up in Charlotte with two habits that never resolved into one: making things, and performing them. Dance classes became recitals became competition stages. Side projects became an app became, eventually, a small company.",
+          "Nobody handed me a lane, so I never learned I was supposed to stay in one."
+        ],
+        "image": null,
+        "plate": { "label": "origin story", "lines": ["charlotte, nc", "dance + code", "both, always"] }
+      },
+      {
+        "num": "02",
+        "slug": "stage",
+        "title": "THE STAGE",
+        "kicker": "perform",
+        "body": [
+          "Seven years of Indian semi-classical and Bollywood dance took me from a Charlotte studio to stages like Ovens Auditorium and the Belk. Theater took it further — Shakespeare leads, musical comedy, stage combat, improv, and one trip around the world in eighty days.",
+          "The stage taught me the thing engineering school can't: how to hold a room, take a note, and do it again tomorrow night."
+        ],
+        "image": { "src": "/media/perform-stage.jpg", "alt": "Aadee performing a salsa number as Rudolpho in Matilda: The Musical", "caption": "matilda: the musical — rudolpho" }
+      },
+      {
+        "num": "03",
+        "slug": "builder",
+        "title": "THE BUILDER",
+        "kicker": "build",
+        "body": [
+          "Somewhere in high school the side projects turned into Aadee Inc — apps, chatbots, and business tools that crossed 100,000 downloads. Since then it's been a rocket-car arcade game, an AR focus app, AI products with a startup, and working machines shipped at four hackathons.",
+          "I like the whole problem — the architecture, the interface, and the person on the other side of the screen."
+        ],
+        "image": { "src": "/media/roadstronaut-menu.jpg", "alt": "ROADSTRONAUT title screen", "caption": "roadstronaut — shipped, playable, honest leaderboard" }
+      },
+      {
+        "num": "04",
+        "slug": "right-now",
+        "title": "RIGHT NOW",
+        "kicker": "raleigh, nc",
+        "body": [
+          "CS and Business Administration at NC State as a Park Scholar. Building internal AI tools at Lenovo, running point on the campus IT desk, and still shipping my own projects on the side.",
+          "The newest habit is picking up a camera — documenting the builds, the internship days, and whatever the next chapter turns out to be."
+        ],
+        "image": { "src": "/media/create-frame.jpg", "alt": "Production still — Aadee mid-scene under stage light", "caption": "still performing, still building" },
+        "statusList": [
+          "nc state — cs + business administration",
+          "park scholar · honors program",
+          "lenovo — ai & analytics intern",
+          "oit — lead it technician",
+          "aadee inc — still shipping"
+        ]
+      }
+    ]
+  },
+
+  "facets": {
+    "heading": "more than the résumé",
+    "sub": "Not four hobbies — one practice, seen from four sides. The stage makes the demos better; the engineering makes the stories shippable.",
+    "items": [
+      {
+        "world": "perform",
+        "label": "The Performer",
+        "to": "/acting",
+        "image": "/media/perform-closeup.jpg",
+        "imageAlt": "Aadee as Laurie in Little Women, reading a letter",
+        "line": "Years of rehearsal taught me to take direction, hold attention, and mean it in front of a room.",
+        "cta": "see the stage work"
+      },
+      {
+        "world": "build",
+        "label": "The Engineer",
+        "to": "/builds",
+        "image": "/media/roadstronaut-play.jpg",
+        "imageAlt": "ROADSTRONAUT gameplay frame",
+        "line": "Software is where the discipline lives — architecture, physics, and products that have to work when I'm not in the room.",
+        "cta": "walk the workshop"
+      },
+      {
+        "world": "work",
+        "label": "The Entrepreneur",
+        "to": "/work",
+        "image": null,
+        "line": "I started a company before I could legally rent a car. Products, clients, launches — the part where things have to matter to someone.",
+        "cta": "the professional record"
+      },
+      {
+        "world": "create",
+        "label": "The Creator",
+        "to": "/create",
+        "image": "/media/hero-face.jpg",
+        "imageAlt": "Aadee mid-dance under stage light",
+        "line": "The camera is the newest instrument — documenting the builds and the days instead of letting them disappear.",
+        "cta": "enter the studio"
+      }
+    ]
+  },
+
+  "now": {
+    "heading": "what i'm making now",
+    "sub": "Pulled straight from the project and studio registries — this section updates itself."
+  },
+
+  "gallery": {
+    "heading": "field notes",
+    "sub": "Frames from the life so far — stages, sets, and screens. Tap any to walk through fullscreen.",
+    "items": [
+      { "src": "/media/portrait.jpg", "alt": "Aadee on stage, arms open wide", "caption": "around the world in 80 days" },
+      { "src": "/media/perform-wide.jpg", "alt": "Aadee in a Little Women scene with castmates", "caption": "little women — laurie" },
+      { "src": "/media/hero-face.jpg", "alt": "Bollywood dance performance pose", "caption": "nrityangan — seven years" },
+      { "src": "/media/create-frame.jpg", "alt": "Production still under colored stage light", "caption": "between scenes" },
+      { "src": "/media/perform-closeup.jpg", "alt": "Aadee reading a letter on stage as Laurie", "caption": "the letter scene" },
+      { "src": "/media/roadstronaut-play.jpg", "alt": "ROADSTRONAUT gameplay", "caption": "the neon night drive" }
+    ],
+    "wanted": [
+      "desk / build setup at NC State",
+      "hackathon team photos (HackNC, VTHacks)",
+      "behind-the-camera / filming stills",
+      "Charlotte-era and campus-life photos",
+      "Aadee Inc / Flavur work moments"
+    ]
+  },
+
+  "worlds": {
+    "heading": "pick a door",
+    "sub": "The four worlds, one hallway. Each opens into a different part of the site.",
+    "items": [
+      { "num": "01", "label": "Professional", "to": "/work", "line": "roles, teams, résumé", "world": "work" },
+      { "num": "02", "label": "Acting", "to": "/acting", "line": "stage, screen, training", "world": "perform" },
+      { "num": "03", "label": "Builds", "to": "/builds", "line": "apps, games, AI, experiments", "world": "build" },
+      { "num": "04", "label": "Content", "to": "/create", "line": "the studio and its footage", "world": "create" }
+    ]
+  },
+
+  "outro": {
+    "line": "That's the tour. The rest of the site is the evidence — and if something in it made you think of a project, a role, or a story, I'd like to hear about it."
+  }
+}

@@ -74,7 +74,7 @@ export default function WorkHero() {
             <a href="#case-studies" className="hu-btn-line">
               Technical projects
             </a>
-            <Link to="/contact" className="hu-btn-line">
+            <Link to="/contact?type=engineering" className="hu-btn-line">
               Contact me
             </Link>
           </motion.div>

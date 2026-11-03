@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
+import { AnimatePresence, motion } from 'framer-motion'
 import { Lock, Flag, Radio, Drama, Route, Gamepad2, ScanEye, Utensils, Trophy, Nfc, Wallet } from 'lucide-react'
 import projects from '@/content/projects.json'
 
@@ -68,7 +68,6 @@ function Exhibit({ p, big }) {
 
 export default function ProjectGallery() {
   const [filter, setFilter] = useState('all')
-  const reduce = useReducedMotion()
   const visible = useMemo(
     () => projects.filter((p) => filter === 'all' || p.categories?.includes(filter)),
     [filter]

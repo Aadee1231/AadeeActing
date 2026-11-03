@@ -16,7 +16,6 @@ const FILTERS = [
   { id: 'ideas', label: 'Ideas' },
 ]
 
-const isExternal = (h) => h && h.startsWith('http')
 const live = (v) => v.status === 'published' && v.source
 
 function Card({ v, big }) {

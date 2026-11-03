@@ -31,7 +31,7 @@ export default function CreateOutro() {
           the studio door is open.
         </p>
         <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
-          <Link to="/contact" className="hu-btn-create">Start a project</Link>
+          <Link to="/contact?type=collaboration" className="hu-btn-create">Start a project</Link>
           {s.youtube && (
             <a href={s.youtube} target="_blank" rel="noreferrer" className="hu-btn-line">YouTube ↗</a>
           )}
