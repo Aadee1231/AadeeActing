@@ -14,7 +14,7 @@ export default function TracePremiere() {
     document.title = 'Trace — Watch the Short Film | Aadee Chheda'
     const description = document.querySelector('meta[name="description"]')
     const previous = description?.getAttribute('content')
-    description?.setAttribute('content', 'Watch Trace, the new short film featuring Aadee Chheda — streaming here and on YouTube.')
+    description?.setAttribute('content', 'Watch Trace, a short film featuring Aadee Chheda — streaming here and on YouTube.')
     return () => {
       if (description && previous) description.setAttribute('content', previous)
     }
@@ -66,18 +66,15 @@ export default function TracePremiere() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.08, ease: EASE }}
           >
-            <p className="hu-label text-[var(--hu-perform)]">the new short film</p>
+            <p className="hu-label text-[var(--hu-perform)]">short film</p>
             <h1 className="hu-serif mt-4 text-[24vw] italic leading-[0.9] text-[var(--hu-paper)] sm:text-8xl lg:text-[8.5rem]">
               Trace
             </h1>
             <p className="hu-label mt-5 text-[var(--hu-faint)]">
               {trace.type} · {trace.runtime} · {trace.year}
             </p>
-            {trace.creditLine && (
-              <p className="hu-faint mt-2 text-sm">{trace.creditLine}</p>
-            )}
             <p className="hu-dim mt-6 max-w-[52ch] text-base leading-relaxed md:text-lg">
-              Watch the full release here — or open it directly on YouTube.
+              Watch the full film here — or open it directly on YouTube.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href="#watch" className="hu-btn-gold">
@@ -115,11 +112,11 @@ export default function TracePremiere() {
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.28, ease: EASE }}
-            aria-label="Also streaming"
+            aria-label="Also available"
           >
             <div className="flex flex-wrap items-center justify-between gap-5">
               <div>
-                <p className="hu-label text-[var(--hu-perform)]">also streaming</p>
+                <p className="hu-label text-[var(--hu-perform)]">also available</p>
                 <h2 className="hu-display mt-2 text-2xl font-semibold tracking-tight sm:text-3xl">
                   {nextFilm.title}
                 </h2>
@@ -129,7 +126,7 @@ export default function TracePremiere() {
               </div>
               <div className="flex flex-wrap gap-4">
                 <Link to="/acting#films" className="hu-label border-b border-[var(--hu-perform)] pb-1 text-[var(--hu-perform)]">
-                  watch in films →
+                  open films section →
                 </Link>
                 <a href={nextFilm.youtubeUrl} target="_blank" rel="noreferrer" className="hu-label inline-flex items-center gap-1.5 border-b border-[var(--hu-line)] pb-1 text-[var(--hu-paper)] transition-colors hover:border-[var(--hu-perform)] hover:text-[var(--hu-perform)]">
                   YouTube <ExternalLink size={12} />

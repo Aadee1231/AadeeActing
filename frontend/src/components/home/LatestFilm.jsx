@@ -27,7 +27,7 @@ export default function LatestFilm() {
           viewport={{ once: true, amount: 0.35 }}
           transition={{ duration: 0.7, ease: EASE }}
         >
-          <Link to="/trace" className="group block" aria-label="Watch Trace on the premiere page">
+          <Link to="/trace" className="group block" aria-label="Watch Trace">
             <div className="hu-frame aspect-video overflow-hidden border-[rgba(232,180,95,0.3)]">
               <img
                 src={film.thumbnail}
@@ -45,7 +45,7 @@ export default function LatestFilm() {
           viewport={{ once: true, amount: 0.35 }}
           transition={{ duration: 0.7, delay: 0.08, ease: EASE }}
         >
-          <p className="hu-label text-[var(--hu-perform)]">latest screen release</p>
+          <p className="hu-label text-[var(--hu-perform)]">latest film</p>
           <div className="mt-2 flex flex-wrap items-baseline gap-x-4 gap-y-1">
             <h2 className="hu-serif text-5xl italic leading-none text-[var(--hu-paper)] sm:text-6xl">
               Trace
@@ -53,8 +53,7 @@ export default function LatestFilm() {
             <p className="hu-label text-[var(--hu-faint)]">{film.type} · {film.runtime}</p>
           </div>
           <p className="hu-dim mt-3 max-w-[54ch] text-sm leading-relaxed md:text-base">
-            Aadee’s standout new screen release is streaming now — watch it on the
-            premiere page without leaving the site.
+            Aadee Chheda’s latest short film. Watch it on the Trace page, or open it directly on YouTube.
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <Link to="/trace" className="hu-btn-gold">

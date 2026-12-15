@@ -61,18 +61,17 @@ export default function ScreenFilms() {
           transition={{ duration: 0.75, ease: EASE }}
         >
           <p className="hu-label flex items-center gap-2 text-[var(--hu-perform)]">
-            <Film size={14} aria-hidden="true" /> new screen work
+            <Film size={14} aria-hidden="true" /> screen work
           </p>
           <div className="mt-4 flex flex-wrap items-end justify-between gap-5">
             <div>
-              <h2 className="hu-h2">Films now streaming</h2>
+              <h2 className="hu-h2">Recent films</h2>
               <p className="hu-dim mt-4 max-w-[56ch] text-sm leading-relaxed md:text-base">
-                Two new screen credits are live — watch them here without leaving the site,
-                or jump straight to YouTube.
+                Two recent screen credits. Watch both films here, or open them directly on YouTube.
               </p>
             </div>
             <Link to="/trace" className="hu-btn-gold">
-              <Ticket size={15} aria-hidden="true" /> Trace premiere page
+              <Ticket size={15} aria-hidden="true" /> Watch Trace
             </Link>
           </div>
         </motion.div>
@@ -102,8 +101,6 @@ export default function ScreenFilms() {
               <YouTubeEmbed
                 videoId={featured.youtubeId}
                 title={`Watch ${featured.title}`}
-                thumbnail={featured.thumbnail}
-                eager
               />
             </div>
             <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
@@ -117,15 +114,12 @@ export default function ScreenFilms() {
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link to="/trace" className="hu-btn-gold">
-                  <Play size={15} aria-hidden="true" /> Open premiere
+                  <Play size={15} aria-hidden="true" /> Watch Trace
                 </Link>
                 <a href={featured.youtubeUrl} target="_blank" rel="noreferrer" className="hu-btn-line !border-[rgba(232,180,95,0.35)] hover:!border-[var(--hu-perform)] hover:!text-[var(--hu-perform)]">
                   YouTube <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </div>
-              <p className="hu-faint mt-6 text-xs leading-relaxed">
-                Streaming now — best experienced full screen, sound on.
-              </p>
             </div>
           </div>
         </motion.article>
@@ -143,8 +137,6 @@ export default function ScreenFilms() {
               <YouTubeEmbed
                 videoId={film.youtubeId}
                 title={`Watch ${film.title}`}
-                thumbnail={film.thumbnail}
-                eager
                 className="h-full"
               />
               <div className="flex flex-col justify-center border-t hu-line p-5 sm:p-7 md:border-l md:border-t-0">
