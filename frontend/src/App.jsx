@@ -15,6 +15,7 @@ import Create from '@/pages/Create'
 import Contact from '@/pages/Contact'
 import Placeholder from '@/pages/Placeholder'
 import ResumeRedirect from '@/pages/ResumeRedirect'
+import TracePremiere from '@/pages/TracePremiere'
 import NotFound from '@/pages/NotFound'
 
 export default function App() {
@@ -37,6 +38,7 @@ export default function App() {
         <Route path="create" element={<Create />} />
         <Route path="about" element={<About />} />
         <Route path="contact" element={<Contact />} />
+        <Route path="trace" element={<TracePremiere />} />
         <Route path="resume" element={<ResumeRedirect />} />
         <Route path="*" element={<NotFound />} />
       </Route>

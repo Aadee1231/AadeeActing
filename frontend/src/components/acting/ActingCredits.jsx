@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useRevealed } from '@/hooks/useRevealed'
 import site from '@/content/site.json'
@@ -26,6 +27,7 @@ const FEATURED = [
 
 function badge(text) {
   const t = (text || '').toLowerCase()
+  if (/screen|film/.test(t)) return { label: 'Screen', cls: 'text-[#c7d2fe]' }
   if (/\blead\b/.test(t) && /comed/.test(t)) return { label: 'Lead · Comedic', cls: 'text-[#f0b8a0]' }
   if (/\bco[-\s]?lead\b/.test(t)) return { label: 'Co-Lead', cls: 'text-[#a8ecf0]' }
   if (/\blead\b/.test(t)) return { label: 'Lead', cls: 'text-[var(--hu-perform)]' }
@@ -127,7 +129,14 @@ export default function ActingCredits() {
                     transition={{ duration: 0.35, ease: EASE }}
                     className="overflow-hidden"
                   >
-                    <p className="hu-dim max-w-[62ch] pb-5 pr-4 text-sm leading-relaxed">{c.role}</p>
+                    <div className="pb-5 pr-4">
+                      <p className="hu-dim max-w-[62ch] text-sm leading-relaxed">{c.role}</p>
+                      {c.link && (
+                        <Link to={c.link} className="hu-label mt-3 inline-flex border-b border-[var(--hu-perform)] pb-1 text-[var(--hu-perform)]">
+                          watch the film →
+                        </Link>
+                      )}
+                    </div>
                   </motion.div>
                 )}
               </AnimatePresence>

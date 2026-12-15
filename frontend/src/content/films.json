@@ -1,0 +1,33 @@
+[
+  {
+    "id": "trace",
+    "title": "Trace",
+    "eyebrow": "Featured release",
+    "type": "Short film",
+    "year": "2026",
+    "runtime": "15 min",
+    "creditLine": "Released by Alli Lambert",
+    "synopsis": "The standout new release in Aadee Chheda's screen work — best experienced in one sitting, full screen, sound on.",
+    "youtubeId": "P_lEZXBI9dQ",
+    "youtubeUrl": "https://www.youtube.com/watch?v=P_lEZXBI9dQ",
+    "thumbnail": "/media/films/trace.jpg",
+    "publishedAt": "2026-12-04",
+    "featured": true
+  },
+  {
+    "id": "how-to-rule-the-world",
+    "title": "How to Rule the World",
+    "eyebrow": "Comedy short film",
+    "type": "Comedy short film",
+    "year": "2026",
+    "runtime": "14 min",
+    "creditLine": "Nameless Panthera Studios · written & directed by Sayali Patukale",
+    "synopsis": "A frustrated college kid finds a podcast called “How to Rule the World” and sets out on a hilariously misguided quest to become a supervillain — with a satisfying twist at the end.",
+    "youtubeId": "yQzvZHmSKVY",
+    "youtubeUrl": "https://www.youtube.com/watch?v=yQzvZHmSKVY",
+    "imdbUrl": "https://www.imdb.com/title/tt50900902/",
+    "thumbnail": "/media/films/how-to-rule-the-world.jpg",
+    "publishedAt": "2026-10-20",
+    "featured": false
+  }
+]

@@ -17,8 +17,9 @@ const navItems = [
 const actingAnchors = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
-  { href: '#credits', label: 'Credits' },
+  { href: '#films', label: 'Films' },
   { href: '#reel', label: 'Reel' },
+  { href: '#credits', label: 'Credits' },
   { href: '#training', label: 'Training' },
   { href: '#photos', label: 'Photos' },
   { href: '#contact', label: 'Contact' },

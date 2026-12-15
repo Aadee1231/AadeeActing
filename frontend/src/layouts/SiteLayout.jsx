@@ -6,7 +6,7 @@ import Footer from '@/components/Footer'
 
 // Hash sections that used to live on the single-page site (aadeec.com/#reel, etc.)
 // They now live on /acting — forward them so old links keep working.
-const LEGACY_HASHES = new Set(['#home', '#about', '#credits', '#reel', '#training', '#photos', '#contact'])
+const LEGACY_HASHES = new Set(['#home', '#about', '#credits', '#reel', '#films', '#training', '#photos', '#contact'])
 
 export default function SiteLayout() {
   const { pathname, hash } = useLocation()
