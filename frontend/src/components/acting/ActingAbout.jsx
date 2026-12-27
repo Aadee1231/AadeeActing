@@ -25,7 +25,7 @@ export default function ActingAbout() {
 
         <div>
           <h2 className="hu-serif text-4xl italic leading-[1.1] tracking-tight md:text-5xl">
-            bio
+            about me
           </h2>
           <div className="hu-dim mt-6 max-w-[60ch] space-y-4 text-sm leading-relaxed md:text-base">
             <p>{site.about.p1}</p>
