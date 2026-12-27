@@ -7,7 +7,7 @@ const EASE = [0.16, 1, 0.3, 1]
 export default function ActingAbout() {
   const { ref, show } = useRevealed(0.25)
   return (
-    <section id="about" ref={ref} className="hu-wrap hu-section !pt-6" aria-label="About the performer">
+    <section id="about" ref={ref} className="hu-wrap hu-section !pt-6" aria-label="Bio">
       <motion.div
         className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-center lg:gap-16"
         initial={{ opacity: 0, y: 28 }}
@@ -25,7 +25,7 @@ export default function ActingAbout() {
 
         <div>
           <h2 className="hu-serif text-4xl italic leading-[1.1] tracking-tight md:text-5xl">
-            the performer
+            bio
           </h2>
           <div className="hu-dim mt-6 max-w-[60ch] space-y-4 text-sm leading-relaxed md:text-base">
             <p>{site.about.p1}</p>

@@ -26,8 +26,8 @@ export default function ActingContact() {
         transition={{ duration: 0.8, ease: EASE }}
       >
         <h2 className="hu-display text-[9vw] font-bold leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
-          CAST THE<br />
-          <span className="hu-serif font-normal italic text-[#ffd9a0]">next one well.</span>
+          CASTING<br />
+          <span className="hu-serif font-normal italic text-[#ffd9a0]">contact.</span>
         </h2>
         <p className="hu-dim mt-5 max-w-[52ch] text-sm leading-relaxed md:text-base">
           For casting, representation, and performance opportunities — based in {site.location}.
@@ -41,7 +41,6 @@ export default function ActingContact() {
             Download ↓
           </a>
         </div>
-        <p className="hu-faint mt-3 text-xs">Acting résumé — separate from the engineering résumé on the Professional page.</p>
 
         <nav className="mt-8 flex flex-wrap gap-x-7 gap-y-3" aria-label="Acting profiles">
           {s.instagram && (
@@ -59,7 +58,7 @@ export default function ActingContact() {
         </nav>
 
         <div className="mt-12">
-          <ContactForm defaultCategory="acting" />
+          <ContactForm defaultCategory="acting" showCategories={false} />
         </div>
       </motion.div>
     </section>

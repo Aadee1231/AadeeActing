@@ -7,14 +7,14 @@ const EASE = [0.16, 1, 0.3, 1]
 // Group the raw training list into scannable disciplines — data unchanged.
 function group(t) {
   const a = t.area.toLowerCase()
-  if (a.includes('shakespeare') || a.includes('monologue') || a.includes('intimacy')) return 'Acting & text'
+  if (a.includes('shakespeare') || a.includes('monologue') || a.includes('intimacy')) return 'Acting'
   if (a.includes('voice') || a.includes('singing') || a.includes('broadway')) return 'Voice & music'
   if (a.includes('dance') || a.includes('tap')) return 'Dance & movement'
   if (a.includes('combat')) return 'Stage combat'
-  return 'Acting & text'
+  return 'Acting'
 }
 
-const ORDER = ['Acting & text', 'Voice & music', 'Dance & movement', 'Stage combat']
+const ORDER = ['Acting', 'Voice & music', 'Dance & movement', 'Stage combat']
 
 export default function ActingTraining() {
   const { ref, show } = useRevealed(0.2)

@@ -34,7 +34,7 @@ function FieldError({ id, children }) {
   )
 }
 
-export default function ContactForm({ defaultCategory = 'general' }) {
+export default function ContactForm({ defaultCategory = 'general', showCategories = true }) {
   const [category, setCategory] = useState(
     INQUIRY_TYPES.some((t) => t.id === defaultCategory) ? defaultCategory : 'general'
   )
@@ -138,6 +138,7 @@ export default function ContactForm({ defaultCategory = 'general' }) {
   return (
     <form onSubmit={onSubmit} noValidate aria-busy={status === 'sending'}>
       {/* what's this about — optional, preselects the subject */}
+      {showCategories && (
       <fieldset>
         <legend className="hu-label text-[var(--hu-faint)]">what is this about? (optional)</legend>
         <div className="mt-3 flex flex-wrap gap-2" role="group">
@@ -161,6 +162,7 @@ export default function ContactForm({ defaultCategory = 'general' }) {
           })}
         </div>
       </fieldset>
+      )}
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2">
         <div>

@@ -40,15 +40,6 @@ export default function ActHero() {
 
       <div className="hu-wrap relative z-10 flex min-h-[calc(100svh-4rem)] flex-col justify-end pb-14 pt-16 lg:grid lg:grid-cols-[1.15fr_0.85fr] lg:items-end lg:gap-10 lg:pb-20">
         <div>
-          <motion.p
-            className="hu-label text-[var(--hu-perform)]"
-            initial={reduce ? false : { opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.35 }}
-          >
-            act i — the perform world
-          </motion.p>
-
           <h1 className="mt-5 select-none">
             <span className="hu-mask">
               <motion.span

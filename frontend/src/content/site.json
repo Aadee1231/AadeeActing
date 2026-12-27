@@ -14,8 +14,8 @@
   },
 
   "about": {
-    "p1": "Dynamic, versatile actor working across stage and film with strong classical and contemporary grounding. Comfortable leading comedy and drama, with Shakespeare and musical theatre experience, trained in stage combat and multiple dance styles.",
-    "p2": "Recent work includes co-lead and lead roles in Shakespeare and modern plays, plus comedic musical features. Dialects include General American and RP; movement and chemistry work support camera-ready performance."
+    "p1": "Dynamic, versatile performer working across stage, screen, and digital content with strong classical and contemporary grounding. Comfortable leading comedy and drama, with Shakespeare and musical theatre experience, trained in stage combat and multiple dance styles.",
+    "p2": "Recent work spans co-lead and lead roles in Shakespeare and modern plays, comedic musical features, and screen work — including the short films Trace and How to Rule the World, plus ongoing content creation. Dialects include General American and RP; movement and chemistry work support camera-ready performance."
   },
 
   "skills": [
@@ -44,6 +44,7 @@
   ],
 
   "training": [
+    { "area": "Advanced Acting",              "teacher": "", "place": "NC State University", "years": "2026" },
     { "area": "Shakespearean Acting & Voice", "teacher": "", "place": "Coaching/Studio", "years": "2025–2026" },
     { "area": "Intimacy / Stage Chemistry",   "teacher": "", "place": "Workshop/Studio", "years": "2024–2025" },
     { "area": "Social Dance",                 "teacher": "", "place": "Foxtrot, Salsa, Cha-Cha, Waltz, Rumba, Shag, and more", "years": "2024–2025" },
